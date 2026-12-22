@@ -14,6 +14,8 @@ jobs:
         env:
           IDUMEA_ICAL_SUITE1: ${{ secrets.IDUMEA_ICAL_SUITE1 }}
           IDUMEA_ICAL_SUITE2: ${{ secrets.IDUMEA_ICAL_SUITE2 }}
+          IDUMEA_ICAL_AIRBNB_SUITE1: ${{ secrets.IDUMEA_ICAL_AIRBNB_SUITE1 }}
+          IDUMEA_ICAL_AIRBNB_SUITE2: ${{ secrets.IDUMEA_ICAL_AIRBNB_SUITE2 }}
         run: python3 scripts/aggiorna_calendario.py disponibilita.js
       - name: Salva se è cambiato qualcosa
         run: |
