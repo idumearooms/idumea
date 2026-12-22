@@ -1,0 +1,25 @@
+SITO IDUMEA ROOMS - NUOVO DESIGN (prova)
+
+COME APRIRLO SUL TUO COMPUTER
+1. Estrai (decomprimi) tutta la cartella dallo zip. Non aprire il file direttamente dentro lo zip.
+2. Fai doppio clic su "index.html": si apre nel browser (Chrome, Edge, Safari, Firefox).
+3. Per vederlo come sul telefono: apri il file sul telefono dopo averlo copiato, oppure sul computer
+   premi F12 e poi il tasto con l'icona telefono/tablet.
+
+COSA PROVARE
+- Premi "Chiedi preventivo" (menu, copertina, barra bianca): si apre la finestra con i calendari a sinistra
+  e il preventivo che si calcola da solo a destra. Scegli date, ospiti (max 3), età dei bambini.
+- In basso a destra trovi nome, contatti, note e i modi per inviare (richiesta, email, Gmail, WhatsApp, copia).
+- Cambia lingua con la bandierina in alto a destra (italiano, inglese, francese, spagnolo, tedesco).
+- Il sito si apre sempre in italiano.
+
+NOTE
+- L'invio al Foglio Google è ancora in MODALITA' PROVA: non parte nulla finché non inserisci l'indirizzo
+  dello script Google nel blocco PRENOTAZIONI in alto in index.html (vedi preventivi-google/).
+- I prezzi di prova vengono da prezzi.js / prezzi.csv. Il Foglio Google "Prezzi" li sostituisce quando collegato.
+- Cartella "preventivi-google": codice del Foglio Google e guida (invariati rispetto alla versione di riferimento).
+- La versione di riferimento del 12 dicembre è rimasta intatta in un'altra cartella.
+
+- 19 dic: frasi del preventivo aggiornate, tasto Copia per primo, "CLICCA QUI!" sul tasto principale, banner extra (riga "banner") e sconto a date (riga "offerta") dal Foglio Prezzi, "Chi siamo" prima delle FAQ. Serve il nuovo Codice.gs nel Foglio.
+
+- 19 dic: in cima a index.html c'e' il blocco "DATI DA MODIFICARE" (REA, capitale sociale, P.IVA, sede, email, WhatsApp, link, testi di Chi siamo) con la guida per cambiarli da GitHub. Privacy e cookie sono definitivi.
