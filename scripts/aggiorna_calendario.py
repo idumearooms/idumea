@@ -17,12 +17,18 @@ def leggi_ics(testo):
 def main(out="disponibilita.js"):
     dati = {"attivo": True,
             "aggiornato": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")}
-    for chiave, var in (("suite1", "IDUMEA_ICAL_SUITE1"), ("suite2", "IDUMEA_ICAL_SUITE2")):
+    for chiave, var, var_airbnb in (("suite1", "IDUMEA_ICAL_SUITE1", "IDUMEA_ICAL_AIRBNB_SUITE1"),
+                                    ("suite2", "IDUMEA_ICAL_SUITE2", "IDUMEA_ICAL_AIRBNB_SUITE2")):
         url = os.environ.get(var, "")
         if not url:
             sys.exit("Manca il segreto " + var)
-        req = urllib.request.Request(url, headers={"User-Agent": "calendario-sito"})
-        dati[chiave] = leggi_ics(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace"))
+        periodi = []
+        for u in (url, os.environ.get(var_airbnb, "")):
+            if not u:
+                continue
+            req = urllib.request.Request(u, headers={"User-Agent": "calendario-sito"})
+            periodi += leggi_ics(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace"))
+        dati[chiave] = sorted(periodi)
     with open(out, "w", encoding="utf-8") as f:
         f.write("/* File generato automaticamente. Non modificare. */\nwindow.DISPONIBILITA = "
                 + json.dumps(dati, indent=1) + ";\n")
