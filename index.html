@@ -261,6 +261,13 @@ var TRADUZIONI = {
     j_tasse_in: " + tourist tax",
     j_sconto: "Long-stay discount",
     j_promo: "Promotional discount",
+    j_tar_1: "rate for 1 guest",
+    j_tar_n: "rate for {n} guests",
+    j_suppl: "Surcharge",
+    j_tassa: "Tourist tax: {x} × {n} {nn} × {e}",
+    j_persona: "person",
+    j_persone: "people",
+    j_tasse_tot: "The total includes the tourist tax.",
     j_totale: "Indicative total",
     j_tasse_incl: "Tourist tax included in the price.",
     j_banner_b: "<b>Children aged {da} to {a} don't pay</b><small>Up to {a} years (not included): no stay charge and no tourist tax, already worked out in the quote.</small>",
@@ -491,6 +498,13 @@ var TRADUZIONI = {
     j_tasse_in: " + taxe de séjour",
     j_sconto: "Remise longs séjours",
     j_promo: "Remise promotionnelle",
+    j_tar_1: "tarif pour 1 personne",
+    j_tar_n: "tarif pour {n} personnes",
+    j_suppl: "Supplément",
+    j_tassa: "Taxe de séjour : {x} × {n} {nn} × {e}",
+    j_persona: "personne",
+    j_persone: "personnes",
+    j_tasse_tot: "Le total comprend la taxe de séjour.",
     j_totale: "Total indicatif",
     j_tasse_incl: "Taxe de séjour incluse dans le prix.",
     j_banner_b: "<b>Les enfants de {da} à {a} ans ne paient pas</b><small>Jusqu'à {a} ans non révolus : ni séjour ni taxe de séjour, déjà calculé dans le devis.</small>",
@@ -721,6 +735,13 @@ var TRADUZIONI = {
     j_tasse_in: " + tasa turística",
     j_sconto: "Descuento por estancias largas",
     j_promo: "Descuento promocional",
+    j_tar_1: "tarifa para 1 persona",
+    j_tar_n: "tarifa para {n} personas",
+    j_suppl: "Suplemento",
+    j_tassa: "Tasa turística: {x} × {n} {nn} × {e}",
+    j_persona: "persona",
+    j_persone: "personas",
+    j_tasse_tot: "El total incluye la tasa turística.",
     j_totale: "Total orientativo",
     j_tasse_incl: "Tasa turística incluida en el precio.",
     j_banner_b: "<b>Los niños de {da} a {a} años no pagan</b><small>Hasta los {a} años no cumplidos: sin coste de estancia ni tasa turística, ya calculado en el presupuesto.</small>",
@@ -951,6 +972,13 @@ var TRADUZIONI = {
     j_tasse_in: " + Kurtaxe",
     j_sconto: "Rabatt für lange Aufenthalte",
     j_promo: "Aktionsrabatt",
+    j_tar_1: "Preis für 1 Person",
+    j_tar_n: "Preis für {n} Personen",
+    j_suppl: "Aufpreis",
+    j_tassa: "Kurtaxe: {x} × {n} {nn} × {e}",
+    j_persona: "Person",
+    j_persone: "Personen",
+    j_tasse_tot: "Die Gesamtsumme enthält die Kurtaxe.",
     j_totale: "Ungefährer Gesamtpreis",
     j_tasse_incl: "Kurtaxe im Preis inbegriffen.",
     j_banner_b: "<b>Kinder von {da} bis {a} Jahren zahlen nicht</b><small>Bis {a} Jahre (ausschließlich): kein Aufenthaltspreis und keine Kurtaxe, bereits im Angebot berechnet.</small>",
@@ -2178,7 +2206,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
   var els=document.querySelectorAll("[data-t]");
   els.forEach(function(e){e._it=e.innerHTML});
   var IT={v_1:"Eccezionale",v_2:"Eccellente",v_3:"Favoloso",v_4:"Ottimo",v_5:"Buono",rec_prova:"recensione di prova",wa_msg:"Buongiorno! Vorrei informazioni su Idumea Rooms.",giorni:"LMMGVSD",leg_agg:"aggiornato",
-    j_m_arrivo:"Clicchi prima la data di <b>arrivo</b> su uno dei due calendari.",j_m_part:"Ora clicchi la data di <b>partenza</b>. L'altra suite è disattivata: per cambiarla prema \"Reimposta calendari\".",j_m_ok:"Perfetto! Ora scelga gli ospiti e ottenga il preventivo.",j_m_min:"Per queste date il soggiorno minimo è di <b>{n} notti</b>. Allunghi il soggiorno.",j_m_occ:"Nel periodo scelto ci sono date già occupate (dal <b>{d}</b>). Scelga un altro periodo o l'altra suite.",j_azzera:"Reimposta calendari",j_hint_date:"Scelga prima le date.",j_hint_min:"Soggiorno minimo non raggiunto.",j_arrivo:"arrivo",j_partenza:"partenza",j_notte:"notte",j_notti:"notti",j_adulto:"adulto",j_adulti:"adulti",j_bambino:"bambino",j_bambini:"bambini",j_ospite_x:"ospite extra",j_ospiti_x:"ospiti extra",j_tar_base:"tariffa base",j_tar_stag:"tariffa stagionale",j_tasse_in:" + tasse di soggiorno",j_banner_b:"<b>I bambini da {da} a {a} anni non pagano</b><small>Fino ai {a} anni non compiuti: niente soggiorno e niente tasse, già calcolato nel preventivo.</small>",j_eta_n:"Età bambino {n}",j_eta_ph:"Selezioni…",j_anno:"anno",j_anni:"anni",j_eta_nota:"Indichi l'età compiuta il giorno di arrivo. Dai {a} anni in su si conta come adulto.",j_hint_eta:"Indichi l'età di ogni bambino.",j_m_nonacc:"Purtroppo i bambini da {da} a {a} anni non compiuti non possono essere ospitati in struttura. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci scriva su WhatsApp</a> per qualsiasi dubbio.",j_hint_nonacc:"Età non accettata in struttura.",j_esente:"Tassa di soggiorno non dovuta per {x}",j_gratis:"{x}: gratis",j_sconto:"Sconto soggiorni lunghi",j_promo:"Sconto promozionale",j_totale:"Totale indicativo",j_tasse_incl:"Tasse di soggiorno incluse nel prezzo.",j_banner:"<b>Sconto del {p}%</b> per soggiorni a partire da {n} notti<small>Perfetto per una vacanza più lunga: lo sconto è già calcolato nel preventivo.</small>",j_nolist:"Il preventivo automatico non è disponibile in questo momento. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci contatti su WhatsApp</a> o scriva a <a href=\"mailto:{em}\">{em}</a>: Le risponderemo con un preventivo.",j_e_cont:"Inserisca un'email valida o un numero di telefono.",j_e_priv:"Per inviare la richiesta spunti la casella dell'informativa privacy.",j_e_att:"Un attimo… riprovi tra qualche secondo.",j_invio:"Compilazione in corso…",j_e_invio:"Non siamo riusciti a inviare la richiesta. Può usare uno dei pulsanti qui sotto (email, Gmail, WhatsApp o Copia).",j_copiato:"Preventivo copiato! Ora può incollarlo dove desidera.",j_e_copia:"Non siamo riusciti a copiare: selezioni il testo a mano.",j_ok_h:"Richiesta inviata!",j_ok_p:"Grazie! Abbiamo ricevuto la Sua richiesta e Le risponderemo al contatto che ha indicato{spam}.<br>Ricordi: il preventivo è indicativo e sarà da noi confermato.",j_spam:" (controlli anche lo spam)",j_prova:"<b>Modalità prova:</b> non è partito nulla, perché manca l'indirizzo dello script Google.",j_torna:"Torna al sito",j_txt_t:"Richiesta di preventivo (indicativo) – Idumea Rooms",j_t_arr:"Arrivo",j_t_par:"Partenza",j_t_nt:"Notti",j_t_osp:"Ospiti",j_t_tot:"TOTALE INDICATIVO",j_t_nv:"Preventivo indicativo e non vincolante: sarà confermato da Idumea Rooms.",j_t_note:"Note del cliente",j_t_cont:"Contatto",j_t_ogg:"Richiesta preventivo",j_ph_cont:"nome@esempio.it oppure +39 333 1234567",j_ph_note:"Per esempio: arriviamo tardi, serve una culla, abbiamo un animale…",j_occ:"Occupato",j_max_ospiti:"Spiacenti! Il numero massimo di ospiti è {n}!",j_par:"Può partire in questa data (poi la suite è occupata)"};
+    j_m_arrivo:"Clicchi prima la data di <b>arrivo</b> su uno dei due calendari.",j_m_part:"Ora clicchi la data di <b>partenza</b>. L'altra suite è disattivata: per cambiarla prema \"Reimposta calendari\".",j_m_ok:"Perfetto! Ora scelga gli ospiti e ottenga il preventivo.",j_m_min:"Per queste date il soggiorno minimo è di <b>{n} notti</b>. Allunghi il soggiorno.",j_m_occ:"Nel periodo scelto ci sono date già occupate (dal <b>{d}</b>). Scelga un altro periodo o l'altra suite.",j_azzera:"Reimposta calendari",j_hint_date:"Scelga prima le date.",j_hint_min:"Soggiorno minimo non raggiunto.",j_arrivo:"arrivo",j_partenza:"partenza",j_notte:"notte",j_notti:"notti",j_adulto:"adulto",j_adulti:"adulti",j_bambino:"bambino",j_bambini:"bambini",j_ospite_x:"ospite extra",j_ospiti_x:"ospiti extra",j_tar_base:"tariffa base",j_tar_stag:"tariffa stagionale",j_tasse_in:" + tasse di soggiorno",j_banner_b:"<b>I bambini da {da} a {a} anni non pagano</b><small>Fino ai {a} anni non compiuti: niente soggiorno e niente tasse, già calcolato nel preventivo.</small>",j_eta_n:"Età bambino {n}",j_eta_ph:"Selezioni…",j_anno:"anno",j_anni:"anni",j_eta_nota:"Indichi l'età compiuta il giorno di arrivo. Dai {a} anni in su si conta come adulto.",j_hint_eta:"Indichi l'età di ogni bambino.",j_m_nonacc:"Purtroppo i bambini da {da} a {a} anni non compiuti non possono essere ospitati in struttura. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci scriva su WhatsApp</a> per qualsiasi dubbio.",j_hint_nonacc:"Età non accettata in struttura.",j_esente:"Tassa di soggiorno non dovuta per {x}",j_gratis:"{x}: gratis",j_sconto:"Sconto soggiorni lunghi",j_promo:"Sconto promozionale",j_tar_1:"tariffa per 1 ospite",j_tar_n:"tariffa per {n} ospiti",j_suppl:"Supplemento",j_tassa:"Tassa di soggiorno: {x} × {n} {nn} × {e}",j_persona:"persona",j_persone:"persone",j_tasse_tot:"Il totale comprende la tassa di soggiorno.",j_totale:"Totale indicativo",j_tasse_incl:"Tasse di soggiorno incluse nel prezzo.",j_banner:"<b>Sconto del {p}%</b> per soggiorni a partire da {n} notti<small>Perfetto per una vacanza più lunga: lo sconto è già calcolato nel preventivo.</small>",j_nolist:"Il preventivo automatico non è disponibile in questo momento. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci contatti su WhatsApp</a> o scriva a <a href=\"mailto:{em}\">{em}</a>: Le risponderemo con un preventivo.",j_e_cont:"Inserisca un'email valida o un numero di telefono.",j_e_priv:"Per inviare la richiesta spunti la casella dell'informativa privacy.",j_e_att:"Un attimo… riprovi tra qualche secondo.",j_invio:"Compilazione in corso…",j_e_invio:"Non siamo riusciti a inviare la richiesta. Può usare uno dei pulsanti qui sotto (email, Gmail, WhatsApp o Copia).",j_copiato:"Preventivo copiato! Ora può incollarlo dove desidera.",j_e_copia:"Non siamo riusciti a copiare: selezioni il testo a mano.",j_ok_h:"Richiesta inviata!",j_ok_p:"Grazie! Abbiamo ricevuto la Sua richiesta e Le risponderemo al contatto che ha indicato{spam}.<br>Ricordi: il preventivo è indicativo e sarà da noi confermato.",j_spam:" (controlli anche lo spam)",j_prova:"<b>Modalità prova:</b> non è partito nulla, perché manca l'indirizzo dello script Google.",j_torna:"Torna al sito",j_txt_t:"Richiesta di preventivo (indicativo) – Idumea Rooms",j_t_arr:"Arrivo",j_t_par:"Partenza",j_t_nt:"Notti",j_t_osp:"Ospiti",j_t_tot:"TOTALE INDICATIVO",j_t_nv:"Preventivo indicativo e non vincolante: sarà confermato da Idumea Rooms.",j_t_note:"Note del cliente",j_t_cont:"Contatto",j_t_ogg:"Richiesta preventivo",j_ph_cont:"nome@esempio.it oppure +39 333 1234567",j_ph_note:"Per esempio: arriviamo tardi, serve una culla, abbiamo un animale…",j_occ:"Occupato",j_max_ospiti:"Spiacenti! Il numero massimo di ospiti è {n}!",j_par:"Può partire in questa data (poi la suite è occupata)"};
   var lang="it",Dd=window.DISPONIBILITA,off=0;
   function T(k){return (lang!=="it"&&TRADUZIONI[lang]&&TRADUZIONI[lang][k])||IT[k]||""}
   function imposta(l){
@@ -2243,17 +2271,24 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
   function dentro(mm,da,a){if(!da||!a)return true;return da<=a?(mm>=da&&mm<=a):(mm>=da||mm<=a)}
   function righe(tipo,s,k){var mm=k.slice(5);return L.filter(function(r){return r.tipo===tipo&&(r.suite===s||r.suite==="all")&&dentro(mm,r.da,r.a)})}
   function ultimo(tipo,s,k){var r=righe(tipo,s,k),sp=r.filter(function(x){return x.da&&x.a});return sp.length?sp[sp.length-1]:(r.length?r[r.length-1]:null)}
-  function cap(s){var r=L.filter(function(x){return x.tipo==="capienza"&&x.suite===s})[0];return r?r.v:3}
+  function cap(s){var r=L.filter(function(x){return x.tipo==="capienza"&&x.suite===s})[0]||L.filter(function(x){return x.tipo==="capienza"&&x.suite==="all"})[0];return r?r.v:3}
   /* fasce d'età dei bambini (dal Foglio Prezzi): non accettati / gratis / pagano solo il soggiorno */
   var TIPI_F=["bambini_non_accettati","bambini_gratis","bambini_solo_soggiorno"],AG=[];
   function fasce(){return L.filter(function(x){return TIPI_F.indexOf(x.tipo)>=0&&!isNaN(parseFloat(x.da))&&!isNaN(parseFloat(x.a))}).map(function(x){return {tipo:x.tipo,da:parseFloat(x.da),a:parseFloat(x.a)}}).sort(function(p,q){return p.da-q.da})}
   function fasciaDi(e){var F=fasce();for(var i=0;i<F.length;i++)if(e>=F[i].da&&e<F[i].a)return F[i];return null}
   function etaMax(){var m=0;fasce().forEach(function(f){if(f.a>m)m=f.a});return m}
+  /* TARIFFE (scheda "Tariffe" del Foglio): prezzo a notte per suite + mese + numero di ospiti che pagano (1, 2, 3). Se non ci sono righe "tariffa" si usa il vecchio sistema base/stagione/persona_extra */
+  function haTariffe(){return L.some(function(x){return x.tipo==="tariffa"})}
+  function tariffa(s,k,n){var m=k.slice(5,7),r=L.filter(function(x){return x.tipo==="tariffa"&&parseInt(x.da,10)===parseInt(m,10)&&x.extra===n&&(x.suite===s||x.suite==="all")});
+    var sp=r.filter(function(x){return x.suite===s});return sp.length?sp[sp.length-1]:(r.length?r[r.length-1]:null)}
   function minimo(s,k){var r=ultimo("minimo",s,k);return r?r.v:1}
   /* offerta promozionale dal Foglio (riga "offerta"): vale se la data di ARRIVO cade nel periodo. Date: AAAA-MM-GG (con anno) oppure MM-GG (ogni anno) */
   function inPeriodo(k,da,a){if(!da||!a)return false;if(da.length>5)return k>=da&&k<=a;return dentro(k.slice(5),da,a)}
-  function offertaRiga(s,ci){var best=null;L.forEach(function(x){if(x.tipo!=="offerta"||!(x.v>0&&x.v<=100)||!(x.suite===s||x.suite==="all")||!inPeriodo(ci,x.da,x.a))return;if(!best||x.v>best.v)best=x});return best}
-  function scontoRiga(s){return L.filter(function(x){return x.tipo==="sconto"&&(x.suite===s||x.suite==="all")&&x.v>0&&parseFloat(x.da)>0})[0]}
+  /* VARIAZIONE PREZZI (riga "variazione" del Foglio): % con segno sulle notti del periodo. Positiva = aumento (non si vede nel preventivo); negativa = sconto (si vede, a meno di PR.mostraSconto:false) */
+  function variazioneRiga(s,k){var best=null;L.forEach(function(x){if(x.tipo!=="variazione"||!(x.v!==0&&Math.abs(x.v)<=300)||!(x.suite===s||x.suite==="all")||!inPeriodo(k,x.da,x.a))return;if(!best||Math.abs(x.v)>Math.abs(best.v))best=x});return best}
+  /* sconto per durata (righe "sconto": da = notti minime, valore = %): con piu' soglie vale solo la piu' alta raggiunta */
+  function scontoRiga(s,n){var best=null;L.forEach(function(x){if(x.tipo!=="sconto"||!(x.suite===s||x.suite==="all")||!(x.v>0)||!(parseFloat(x.da)>0)||parseFloat(x.da)>n)return;if(!best||parseFloat(x.da)>parseFloat(best.da))best=x});return best}
+  function scontoBanner(){var best=null;L.forEach(function(x){if(x.tipo!=="sconto"||!(x.v>0)||!(parseFloat(x.da)>0))return;if(!best||parseFloat(x.da)<parseFloat(best.da))best=x});return best}
   /* stato */
   var S={suite:null,ci:null,co:null},errore="",Q=null,t0=0;
   function msg(t,err){var m=$("pr-msg");m.innerHTML=t;m.className="pr-msg"+(err?" err":"")}
@@ -2295,7 +2330,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     var nl=vp>=9.5?1:vp>=9?2:vp>=8.6?3:vp>=8?4:vp>=7?5:0;/* fasce delle diciture Booking; sotto 7 solo il numero */
     document.querySelectorAll("[data-ecc]").forEach(function(e){if(nl){e.textContent=T("v_"+nl);e.style.display=""}else e.style.display="none"});
     /* banner sconto */
-    var sr=L.filter(function(x){return x.tipo==="sconto"&&x.v>0&&parseFloat(x.da)>0})[0],bn=$("pr-banner");
+    var sr=scontoBanner(),bn=$("pr-banner");
     if(sr){bn.innerHTML=F("j_banner",{p:String(sr.v).replace(".",","),n:parseFloat(sr.da)});bn.style.display="block"}else bn.style.display="none";$("hb1").innerHTML=bn.innerHTML;$("hb1").style.display=bn.style.display;
     var fg=fasce().filter(function(f){return f.tipo==="bambini_gratis"})[0],b2=$("pr-banner2");
     if(fg){b2.innerHTML=F("j_banner_b",{da:fg.da,a:fg.a});b2.style.display="block"}else b2.style.display="none";$("hb2").innerHTML=b2.innerHTML;$("hb2").style.display=b2.style.display;
@@ -2335,6 +2370,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     for(var ei=0;ei<nb;ei++){if(AG[ei]===undefined||AG[ei]===""){manca=true;continue}var fz=fasciaDi(+AG[ei]);if(fz&&fz.tipo==="bambini_non_accettati")nonacc=fz}
     if(nonacc){ok=false;hint=T("j_hint_nonacc");msg(F("j_m_nonacc",{da:nonacc.da,a:nonacc.a,wa:"https://wa.me/"+(PR.whatsapp||"393339413855")}),true)}
     else if(manca){ok=false;if(!hint)hint=T("j_hint_eta")}
+    if(ok&&haTariffe()){var qm=calcola();if(qm.manca){ok=false;hint="";msg(F("j_nolist",{wa:"https://wa.me/"+(PR.whatsapp||"393339413855"),em:PR.emailHost||"idumearooms@gmail.com"}),true)}}
     var tot=(+$("pr-ad").value||0)+(+$("pr-bb").value||0),mx=$("pr-max");
     if(tot>c){ok=false;hint="";mx.textContent=F("j_max_ospiti",{n:c});mx.style.display="block"}else{mx.textContent="";mx.style.display="none"}
     $("pr-btn").disabled=!ok;$("pr-hint").textContent=hint;
@@ -2346,44 +2382,58 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     var eta=FA.length?AG.slice(0,bb).map(Number):[];
     var q={suite:s,ci:S.ci,co:S.co,n:n,ad:ad,bb:bb,eta:eta,righe:[]};
     /* i prezzi del Foglio comprendono già le tasse di soggiorno: la tassa serve solo per togliere la quota dei bambini esenti */
-    var notti=0,rE=ultimo("persona_extra",s,S.ci),incl=rE&&rE.extra!==null?rE.extra:99,gr={},tassaEsente=0;
-    for(var k=S.ci,ix=0;k<S.co;k=addG(k,1),ix++){
-      var st=ultimo("stagione",s,k),bs=ultimo("base",s,k),p=st?st.v:(bs?bs.v:0),nome=st?"j_tar_stag":"j_tar_base";
-      var kk=nome+"|"+p;gr[kk]=gr[kk]||{nome:nome,p:p,n:0};gr[kk].n++;notti+=p;
-      var ta=ultimo("tassa",s,k);tassaEsente+=(ta&&ix<(ta.extra||999))?ta.v:0;
-    }
-    /* ordine dei posti: adulti, poi bambini che pagano il soggiorno, poi bambini gratis; i primi "incl" posti sono compresi nel prezzo della notte */
-    var P=[],i;
+    var TF=haTariffe(),notti=0,rE=TF?null:ultimo("persona_extra",s,S.ci),incl=rE&&rE.extra!==null?rE.extra:99,gr={},tassaEsente=0,gT={},detrT=0,i;
+    /* chi paga: adulti + bambini senza fascia + bambini "solo soggiorno"; i bambini "gratis" non pagano e non fanno salire la tariffa */
+    var P=[],ks=[],kg=[],kt=[];
     for(i=0;i<ad;i++)P.push("ad");
-    var ks=[],kg=[],kt=[];
     for(i=0;i<bb;i++){var fz=FA.length?fasciaDi(eta[i]):null,tp=fz?fz.tipo:"";
       if(tp==="bambini_gratis")kg.push(i);else if(tp==="bambini_solo_soggiorno")ks.push(i);else kt.push(i)}
     kt.forEach(function(){P.push("tt")});ks.forEach(function(){P.push("ks")});kg.forEach(function(){P.push("kg")});
+    var paganti=ad+kt.length+ks.length,tier=Math.min(Math.max(paganti,1),3),nightP=[];
+    for(var k=S.ci,ix=0;k<S.co;k=addG(k,1),ix++){
+      var p,nome,lab="",pv=0;
+      if(TF){var tf=tariffa(s,k,tier);if(!tf){q.manca=true;p=0}else{p=tf.v;var vr=variazioneRiga(s,k);if(vr){if(vr.v>0||PR.mostraSconto===false)p=Math.round(p*(100+vr.v))/100;else pv=vr.v}}nome="j_tar_tariffa";lab=tier===1?T("j_tar_1"):F("j_tar_n",{n:tier})}
+      else{var st=ultimo("stagione",s,k),bs=ultimo("base",s,k);p=st?st.v:(bs?bs.v:0);nome=st?"j_tar_stag":"j_tar_base"}
+      var kk=nome+"|"+p;gr[kk]=gr[kk]||{nome:nome,lab:lab,p:p,n:0};gr[kk].n++;notti+=p;nightP.push([k,p,pv]);
+      var ta=ultimo("tassa",s,k);
+      if(ta&&ix<(ta.extra||999)){tassaEsente+=ta.v;
+        if(TF){var ti=ultimo("tassainclusa",s,k);/* "Si": la tassa e' gia' nel prezzo (si toglie ai bambini esenti); "No": si aggiunge al totale */
+          if(ti&&ti.v===1)detrT+=ta.v;else if(ta.v>0)gT[ta.v]=(gT[ta.v]||0)+1}}
+    }
+    /* vecchio sistema: i primi "incl" posti sono compresi nel prezzo della notte; con le tariffe invece la tassa e' gia' nel prezzo dei soli paganti */
     var ospX=0,esenti=0;
-    P.forEach(function(t,j){
+    if(TF)esenti=0;
+    else P.forEach(function(t,j){
       if(j<incl){if(t==="ks"||t==="kg")esenti++}
       else if(t!=="kg"){ospX++;if(t==="ks")esenti++}
     });
-    Object.keys(gr).forEach(function(g){var x=gr[g];q.righe.push([x.n+" "+T(x.n===1?"j_notte":"j_notti")+" × "+eur(x.p)+" ("+T(x.nome)+")",x.n*x.p])});
+    Object.keys(gr).forEach(function(g){var x=gr[g];q.righe.push([x.n+" "+T(x.n===1?"j_notte":"j_notti")+" × "+eur(x.p)+" ("+(x.lab||T(x.nome))+")",x.n*x.p])});
     var sub=notti;
     if(ospX>0&&rE){var eP=ospX*rE.v*n;q.righe.push([ospX+" "+T(ospX===1?"j_ospite_x":"j_ospiti_x")+" × "+n+" "+T("j_notti")+" × "+eur(rE.v),eP]);sub+=eP}
-    if(esenti>0&&tassaEsente>0){var ex=Math.round(esenti*tassaEsente*100)/100,nbm=function(c){return c+" "+T(c===1?"j_bambino":"j_bambini")};
+    if(!TF&&esenti>0&&tassaEsente>0){var ex=Math.round(esenti*tassaEsente*100)/100,nbm=function(c){return c+" "+T(c===1?"j_bambino":"j_bambini")};
       q.righe.push([F("j_esente",{x:nbm(esenti)}),-ex]);sub-=ex}
+    if(TF&&ks.length&&detrT>0){var ex2=Math.round(ks.length*detrT*100)/100;q.righe.push([F("j_esente",{x:ks.length+" "+T(ks.length===1?"j_bambino":"j_bambini")}),-ex2]);sub-=ex2}
     if(kg.length)q.righe.push([F("j_gratis",{x:kg.length+" "+T(kg.length===1?"j_bambino":"j_bambini")}),0]);
     sub=Math.max(0,sub);
-    var sc=0,scR=scontoRiga(s);
-    if(scR&&n>=parseFloat(scR.da)){sc=Math.round(sub*scR.v)/100;q.righe.push([T("j_sconto")+" −"+String(scR.v).replace(".",",")+"%",-sc])}
-    var dopo=sub-sc,so=0,oR=offertaRiga(s,S.ci);
-    if(oR){so=Math.round(dopo*oR.v)/100;q.righe.push([T("j_promo")+" −"+String(oR.v).replace(".",",")+"%",-so])}
-    q.tot=Math.round((dopo-so)*100)/100;
+    var sc=0,scR=scontoRiga(s,n);
+    if(scR){sc=Math.round(sub*scR.v)/100;q.righe.push([T("j_sconto")+" −"+String(scR.v).replace(".",",")+"%",-sc])}
+    var dopo=sub-sc,so=0,fSc=sub>0?dopo/sub:1;
+    var og={};nightP.forEach(function(x){if(!x[2])return;og[x[2]]=og[x[2]]||{v:x[2],n:0,s:0};og[x[2]].n++;og[x[2]].s+=x[1]});/* sconti sulle sole notti del periodo */
+    Object.keys(og).forEach(function(c){var x=og[c],o1=Math.round(x.s*fSc*(-x.v))/100;so+=o1;q.righe.push([T("j_promo")+" −"+String(-x.v).replace(".",",")+"% ("+x.n+" "+T(x.n===1?"j_notte":"j_notti")+")",-o1])});
+    var tassa=0;
+    if(TF){/* con le tariffe i prezzi sono SENZA tassa: si aggiunge per adulti e bambini senza esenzione (non per i bambini "gratis" e "solo soggiorno") */
+      var pt=ad+kt.length;
+      if(pt>0)Object.keys(gT).forEach(function(r){var e=parseFloat(r),tt=Math.round(pt*e*gT[r]*100)/100;if(tt>0){tassa+=tt;q.righe.push([F("j_tassa",{x:pt+" "+T(pt===1?"j_persona":"j_persone"),n:gT[r],nn:T(gT[r]===1?"j_notte":"j_notti"),e:eur(e)}),tt])}})}
+    q.tot=Math.round((dopo-so+tassa)*100)/100;
     return q;
   }
+  function tasseNota(){return haTariffe()?T("j_tasse_tot"):T("j_tasse_incl")}
   function etaTxt(q){return q.eta&&q.eta.length?" ("+q.eta.join(", ")+" "+T("j_anni")+")":""}
   function testo(q,contatto){
     var nt=function(n,a,b){return n+" "+T(n===1?a:b)};
     var X=[T("j_txt_t"),"",NOME[q.suite],T("j_t_arr")+": "+fmt(q.ci),T("j_t_par")+": "+fmt(q.co),T("j_t_nt")+": "+q.n,T("j_t_osp")+": "+nt(q.ad,"j_adulto","j_adulti")+(q.bb?", "+nt(q.bb,"j_bambino","j_bambini")+etaTxt(q):""),""];
     q.righe.forEach(function(r){X.push(r[0]+": "+eurT(r[1]))});
-    X.push(T("j_t_tot")+": "+eurT(q.tot),T("j_tasse_incl"),"",T("j_t_nv"));
+    X.push(T("j_t_tot")+": "+eurT(q.tot),tasseNota(),"",T("j_t_nv"));
     var nt2=$("f-note").value.trim();if(nt2)X.push("",T("j_t_note")+": "+nt2);
     if(contatto)X.push(T("j_t_cont")+": "+contatto);
     X.push("(lang: "+lang+")");
@@ -2394,7 +2444,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     var h="<tr><td><b>"+NOME[Q.suite]+"</b><br>"+fmt(Q.ci)+" → "+fmt(Q.co)+"<br>"+Z(Q.n,"j_notte","j_notti")+" · "+Z(Q.ad,"j_adulto","j_adulti")+(Q.bb?" · "+Z(Q.bb,"j_bambino","j_bambini")+etaTxt(Q):"")+"</td><td></td></tr>";
     Q.righe.forEach(function(r){h+="<tr><td>"+r[0]+"</td><td>"+eur(r[1])+"</td></tr>"});
     h+='<tr class="tot"><td>'+T("j_totale")+"</td><td>"+eur(Q.tot)+"</td></tr>";
-    h+='<tr class="info"><td colspan="2"><b>'+T("j_tasse_incl")+"</b></td></tr>";
+    h+='<tr class="info"><td colspan="2"><b>'+tasseNota()+"</b></td></tr>";
     $("pv-tab").innerHTML=h;agg();
   }
   function testoInvia(){var e=$("pv-invia");return lang==="it"?e._it:((TRADUZIONI[lang]&&TRADUZIONI[lang].b_invia)||e._it)}
@@ -2430,7 +2480,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     if(!c||(!mail&&!tel)){esito(T("j_e_cont"),"ko");$("f-contatto").focus();return}
     if($("f-trap").value)return;                                                /* trappola anti-spam */
     if(Date.now()-t0<2500){esito(T("j_e_att"),"ko");return}
-    var payload={nome:$("f-nome").value.trim(),contatto:c,suite:NOME[Q.suite],checkin:Q.ci,checkout:Q.co,notti:Q.n,adulti:Q.ad,bambini:Q.bb,consenso:true,totale:Q.tot,note:$("f-note").value.trim(),preventivo:testo(Q,c),sito_web:""};
+    var payload={nome:$("f-nome").value.trim(),contatto:c,suite:NOME[Q.suite],checkin:Q.ci,checkout:Q.co,notti:Q.n,adulti:Q.ad,bambini:Q.bb,consenso:true,totale:Q.tot,note:$("f-note").value.trim(),preventivo:testo(Q,c),fonte:FONTE,sito_web:""};
     var fine=function(prova){
       $("pv-corpo").style.display="none";var o=$("pv-ok");o.style.display="block";
       o.innerHTML="<h3>"+T("j_ok_h")+"</h3><p>"+F("j_ok_p",{spam:mail?T("j_spam"):""})+"</p>"+(prova?'<div class="pr-esito prova">'+T("j_prova")+"</div>":"")+'<p style="margin-top:14px"><button class="btn" type="button" id="ok-chiudi">'+T("j_torna")+"</button></p>";
