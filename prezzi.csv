@@ -104,13 +104,13 @@ tariffa,suite1,09,,74,1,
 tariffa,suite1,09,,82,2,
 tariffa,suite1,09,,95,3,
 minimo,suite1,09-01,09-30,2,,
-tassa,suite1,09-01,09-30,2,5,
+tassa,suite1,09-01,09-30,3,5,
 tassainclusa,suite1,09-01,09-30,0,,
 tariffa,suite2,09,,65,1,
 tariffa,suite2,09,,73,2,
 tariffa,suite2,09,,85,3,
 minimo,suite2,09-01,09-30,2,,
-tassa,suite2,09-01,09-30,2,5,
+tassa,suite2,09-01,09-30,3,5,
 tassainclusa,suite2,09-01,09-30,0,,
 tariffa,suite1,10,,69,1,
 tariffa,suite1,10,,77,2,
@@ -148,9 +148,11 @@ tariffa,suite2,12,,71,3,
 minimo,suite2,12-01,12-31,1,,
 tassa,suite2,12-01,12-31,2,5,
 tassainclusa,suite2,12-01,12-31,0,,
-capienza,all,,,3,,Ospiti massimi: all = tutte e due le suite  oppure suite1 / suite2
+capienza,suite1,,,3,,Ospiti massimi (prova)
+capienza,suite2,,,3,,Ospiti massimi (prova)
 punteggio,all,,,9.6,,Punteggio Booking (da 1 a 10): cambia qui e si aggiorna in tutto il sito
-sconto,all,7,,10,,Sconto % per soggiorni di almeno 7 notti (se metti più righe vale solo la soglia più alta raggiunta)
-bambini_non_accettati,all,0,2,0,,Da 0 a 2 anni non compiuti: non accettati
-bambini_gratis,all,2,7,0,,Da 2 a 7 anni non compiuti: non pagano né soggiorno né tasse
-bambini_solo_soggiorno,all,7,13,0,,Da 7 a 13 anni non compiuti: pagano il soggiorno ma non le tasse
+sconto,all,7,,10,,Sconto % per soggiorni di almeno 7 notti (prova)
+bambini_non_accettati,all,0,2,0,,Da 0 a 2 anni non compiuti: non accettati (prova)
+bambini_gratis,all,2,7,0,,Da 2 a 7 anni non compiuti: non pagano né soggiorno né tasse (prova)
+bambini_solo_soggiorno,all,7,13,0,,Da 7 a 13 anni non compiuti (fino a 12 anni compiuti): pagano il soggiorno ma non le tasse (prova)
+banner,all,,,0,,Aperti%20anche%20a%20Capodanno!%20%7C%20Prenota%20ora%20le%20ultime%20date
