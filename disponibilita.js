@@ -1,7 +1,7 @@
 /* File generato automaticamente. Non modificare. */
 window.DISPONIBILITA = {
  "attivo": true,
- "aggiornato": "2026-12-23 01:25 UTC",
+ "aggiornato": "2026-12-23 02:22 UTC",
  "suite1": [
   [
    "2026-12-23",
