@@ -116,6 +116,10 @@ var DATI = {
   }
 };
 </script>
+<link rel="preload" as="image" href="immagini/suite1-letto4.jpg" fetchpriority="high"><!-- foto di copertina: si scarica subito, senza scatti -->
+<link rel="preload" as="font" type="font/woff2" href="fonts/CormorantGaramond-normal-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/CormorantGaramond-italic-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/Montserrat-normal-400-latin.woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css"><!-- caratteri salvati nel sito, nessun collegamento a Google -->
 <script>document.documentElement.classList.add("js")</script>
 <script src="disponibilita.js"></script>
@@ -179,7 +183,7 @@ var PRENOTAZIONI = {
   emailHost: DATI.email,
   whatsapp: DATI.whatsapp,
   /* Indirizzo dello script Google (vedi la guida in preventivi-google/). Finché resta questo testo, l'invio è in modalità PROVA e i prezzi vengono dalla copia di riserva. */
-  urlScript: "https://script.google.com/macros/s/AKfycbzYeeEr9AS_giahDVId_Yqu2Jpml21gxFBzP6Z5xZiSJNuq_RCKcgmFSFw-HTkOmsOrdA/exec"
+  urlScript: "INCOLLA_QUI_L_URL_DELLO_SCRIPT_GOOGLE"
 };
 /* ╚═══════════════════════════════════════════════════════════════╝ */
 </script>
@@ -275,7 +279,7 @@ var TRADUZIONI = {
     j_e_cont: "Enter a valid email or a phone number.",
     j_e_priv: "To send the request, tick the privacy policy box.",
     j_e_att: "One moment… please try again in a few seconds.",
-    j_invio: "Sending…",
+    j_invio: "Filling in…",
     j_e_invio: "We could not send the request. You can use one of the buttons below (email, Gmail, WhatsApp or Copy).",
     j_copiato: "Quote copied! You can now paste it anywhere.",
     j_e_copia: "We could not copy: please select the text by hand.",
@@ -505,7 +509,7 @@ var TRADUZIONI = {
     j_e_cont: "Saisissez un e-mail valide ou un numéro de téléphone.",
     j_e_priv: "Pour envoyer la demande, cochez la case de la politique de confidentialité.",
     j_e_att: "Un instant… réessayez dans quelques secondes.",
-    j_invio: "Envoi en cours…",
+    j_invio: "Remplissage en cours…",
     j_e_invio: "Impossible d'envoyer la demande. Vous pouvez utiliser l'un des boutons ci-dessous (e-mail, Gmail, WhatsApp ou Copier).",
     j_copiato: "Devis copié ! Vous pouvez maintenant le coller où vous voulez.",
     j_e_copia: "Impossible de copier : sélectionnez le texte à la main.",
@@ -735,7 +739,7 @@ var TRADUZIONI = {
     j_e_cont: "Introduzca un email válido o un número de teléfono.",
     j_e_priv: "Para enviar la solicitud, marque la casilla de la política de privacidad.",
     j_e_att: "Un momento… vuelva a intentarlo en unos segundos.",
-    j_invio: "Enviando…",
+    j_invio: "Rellenando…",
     j_e_invio: "No hemos podido enviar la solicitud. Puede usar uno de los botones de abajo (email, Gmail, WhatsApp o Copiar).",
     j_copiato: "¡Presupuesto copiado! Ya puede pegarlo donde quiera.",
     j_e_copia: "No hemos podido copiar: seleccione el texto a mano.",
@@ -965,7 +969,7 @@ var TRADUZIONI = {
     j_e_cont: "Geben Sie eine gültige E-Mail-Adresse oder eine Telefonnummer ein.",
     j_e_priv: "Um die Anfrage zu senden, setzen Sie das Häkchen bei der Datenschutzerklärung.",
     j_e_att: "Einen Moment… bitte versuchen Sie es in ein paar Sekunden erneut.",
-    j_invio: "Wird gesendet…",
+    j_invio: "Wird ausgefüllt…",
     j_e_invio: "Die Anfrage konnte nicht gesendet werden. Sie können eine der Schaltflächen unten verwenden (E-Mail, Gmail, WhatsApp oder Kopieren).",
     j_copiato: "Angebot kopiert! Sie können es jetzt überall einfügen.",
     j_e_copia: "Kopieren nicht möglich: Bitte markieren Sie den Text von Hand.",
@@ -1552,6 +1556,11 @@ header.solido nav a.vai{background:var(--mattone);color:#fff!important;border-co
  .pv-mini{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:65;align-items:center;justify-content:space-between;gap:10px;background:var(--beige-chiaro);border-top:1px solid var(--sabbia);padding:10px 14px;box-shadow:0 -8px 24px rgba(40,16,3,.25)}
  .pv-mini span{font:italic 600 1.6rem var(--titoli);color:var(--mattone)}
  .pv-mini .btn{margin:0;padding:12px 18px;font-size:.74rem;letter-spacing:.1em}
+ /* telefono: "Annulla e torna al sito" e il tasto di invio stanno nella barra fissa in basso, accanto al prezzo */
+ #pv-mini-b{display:none}
+ .pv-mini{min-height:72px}
+ .pv-azioni{position:fixed;z-index:66;left:122px;right:10px;bottom:10px;margin:0;gap:6px;flex-wrap:nowrap}
+ .pv-azioni .btn{flex:1 1 0;min-width:0;margin:0;min-height:52px;padding:6px 8px;font-size:.64rem;letter-spacing:.04em;line-height:1.2;white-space:normal;text-align:center}
 }
 .pv-sx .banners{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 .pv-sx .banners .pr-banner{flex:1 1 240px;margin:0;font-size:.82rem;padding:8px 12px}
@@ -1850,6 +1859,8 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
  #f-priv{width:26px;height:26px}
  #pv .passi a,#pv .btn,#pv button{padding-top:0;padding-bottom:0}
 }
+/* testi dei tasti "Invia per email / Gmail / WhatsApp" centrati nel contorno */
+#pv .pv-alt .btn{display:flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;line-height:1.25;text-align:center;box-sizing:border-box}
 </style>
 </head>
 <body>
@@ -2166,7 +2177,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
   var els=document.querySelectorAll("[data-t]");
   els.forEach(function(e){e._it=e.innerHTML});
   var IT={v_1:"Eccezionale",v_2:"Eccellente",v_3:"Favoloso",v_4:"Ottimo",v_5:"Buono",rec_prova:"recensione di prova",wa_msg:"Buongiorno! Vorrei informazioni su Idumea Rooms.",giorni:"LMMGVSD",leg_agg:"aggiornato",
-    j_m_arrivo:"Clicchi prima la data di <b>arrivo</b> su uno dei due calendari.",j_m_part:"Ora clicchi la data di <b>partenza</b>. L'altra suite è disattivata: per cambiarla prema \"Reimposta calendari\".",j_m_ok:"Perfetto! Ora scelga gli ospiti e ottenga il preventivo.",j_m_min:"Per queste date il soggiorno minimo è di <b>{n} notti</b>. Allunghi il soggiorno.",j_m_occ:"Nel periodo scelto ci sono date già occupate (dal <b>{d}</b>). Scelga un altro periodo o l'altra suite.",j_azzera:"Reimposta calendari",j_hint_date:"Scelga prima le date.",j_hint_min:"Soggiorno minimo non raggiunto.",j_arrivo:"arrivo",j_partenza:"partenza",j_notte:"notte",j_notti:"notti",j_adulto:"adulto",j_adulti:"adulti",j_bambino:"bambino",j_bambini:"bambini",j_ospite_x:"ospite extra",j_ospiti_x:"ospiti extra",j_tar_base:"tariffa base",j_tar_stag:"tariffa stagionale",j_tasse_in:" + tasse di soggiorno",j_banner_b:"<b>I bambini da {da} a {a} anni non pagano</b><small>Fino ai {a} anni non compiuti: niente soggiorno e niente tasse, già calcolato nel preventivo.</small>",j_eta_n:"Età bambino {n}",j_eta_ph:"Selezioni…",j_anno:"anno",j_anni:"anni",j_eta_nota:"Indichi l'età compiuta il giorno di arrivo. Dai {a} anni in su si conta come adulto.",j_hint_eta:"Indichi l'età di ogni bambino.",j_m_nonacc:"Purtroppo i bambini da {da} a {a} anni non compiuti non possono essere ospitati in struttura. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci scriva su WhatsApp</a> per qualsiasi dubbio.",j_hint_nonacc:"Età non accettata in struttura.",j_esente:"Tassa di soggiorno non dovuta per {x}",j_gratis:"{x}: gratis",j_sconto:"Sconto soggiorni lunghi",j_promo:"Sconto promozionale",j_totale:"Totale indicativo",j_tasse_incl:"Tasse di soggiorno incluse nel prezzo.",j_banner:"<b>Sconto del {p}%</b> per soggiorni a partire da {n} notti<small>Perfetto per una vacanza più lunga: lo sconto è già calcolato nel preventivo.</small>",j_nolist:"Il preventivo automatico non è disponibile in questo momento. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci contatti su WhatsApp</a> o scriva a <a href=\"mailto:{em}\">{em}</a>: Le risponderemo con un preventivo.",j_e_cont:"Inserisca un'email valida o un numero di telefono.",j_e_priv:"Per inviare la richiesta spunti la casella dell'informativa privacy.",j_e_att:"Un attimo… riprovi tra qualche secondo.",j_invio:"Invio in corso…",j_e_invio:"Non siamo riusciti a inviare la richiesta. Può usare uno dei pulsanti qui sotto (email, Gmail, WhatsApp o Copia).",j_copiato:"Preventivo copiato! Ora può incollarlo dove desidera.",j_e_copia:"Non siamo riusciti a copiare: selezioni il testo a mano.",j_ok_h:"Richiesta inviata!",j_ok_p:"Grazie! Abbiamo ricevuto la Sua richiesta e Le risponderemo al contatto che ha indicato{spam}.<br>Ricordi: il preventivo è indicativo e sarà da noi confermato.",j_spam:" (controlli anche lo spam)",j_prova:"<b>Modalità prova:</b> non è partito nulla, perché manca l'indirizzo dello script Google.",j_torna:"Torna al sito",j_txt_t:"Richiesta di preventivo (indicativo) – Idumea Rooms",j_t_arr:"Arrivo",j_t_par:"Partenza",j_t_nt:"Notti",j_t_osp:"Ospiti",j_t_tot:"TOTALE INDICATIVO",j_t_nv:"Preventivo indicativo e non vincolante: sarà confermato da Idumea Rooms.",j_t_note:"Note del cliente",j_t_cont:"Contatto",j_t_ogg:"Richiesta preventivo",j_ph_cont:"nome@esempio.it oppure +39 333 1234567",j_ph_note:"Per esempio: arriviamo tardi, serve una culla, abbiamo un animale…",j_occ:"Occupato",j_max_ospiti:"Spiacenti! Il numero massimo di ospiti è {n}!",j_par:"Può partire in questa data (poi la suite è occupata)"};
+    j_m_arrivo:"Clicchi prima la data di <b>arrivo</b> su uno dei due calendari.",j_m_part:"Ora clicchi la data di <b>partenza</b>. L'altra suite è disattivata: per cambiarla prema \"Reimposta calendari\".",j_m_ok:"Perfetto! Ora scelga gli ospiti e ottenga il preventivo.",j_m_min:"Per queste date il soggiorno minimo è di <b>{n} notti</b>. Allunghi il soggiorno.",j_m_occ:"Nel periodo scelto ci sono date già occupate (dal <b>{d}</b>). Scelga un altro periodo o l'altra suite.",j_azzera:"Reimposta calendari",j_hint_date:"Scelga prima le date.",j_hint_min:"Soggiorno minimo non raggiunto.",j_arrivo:"arrivo",j_partenza:"partenza",j_notte:"notte",j_notti:"notti",j_adulto:"adulto",j_adulti:"adulti",j_bambino:"bambino",j_bambini:"bambini",j_ospite_x:"ospite extra",j_ospiti_x:"ospiti extra",j_tar_base:"tariffa base",j_tar_stag:"tariffa stagionale",j_tasse_in:" + tasse di soggiorno",j_banner_b:"<b>I bambini da {da} a {a} anni non pagano</b><small>Fino ai {a} anni non compiuti: niente soggiorno e niente tasse, già calcolato nel preventivo.</small>",j_eta_n:"Età bambino {n}",j_eta_ph:"Selezioni…",j_anno:"anno",j_anni:"anni",j_eta_nota:"Indichi l'età compiuta il giorno di arrivo. Dai {a} anni in su si conta come adulto.",j_hint_eta:"Indichi l'età di ogni bambino.",j_m_nonacc:"Purtroppo i bambini da {da} a {a} anni non compiuti non possono essere ospitati in struttura. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci scriva su WhatsApp</a> per qualsiasi dubbio.",j_hint_nonacc:"Età non accettata in struttura.",j_esente:"Tassa di soggiorno non dovuta per {x}",j_gratis:"{x}: gratis",j_sconto:"Sconto soggiorni lunghi",j_promo:"Sconto promozionale",j_totale:"Totale indicativo",j_tasse_incl:"Tasse di soggiorno incluse nel prezzo.",j_banner:"<b>Sconto del {p}%</b> per soggiorni a partire da {n} notti<small>Perfetto per una vacanza più lunga: lo sconto è già calcolato nel preventivo.</small>",j_nolist:"Il preventivo automatico non è disponibile in questo momento. <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\">Ci contatti su WhatsApp</a> o scriva a <a href=\"mailto:{em}\">{em}</a>: Le risponderemo con un preventivo.",j_e_cont:"Inserisca un'email valida o un numero di telefono.",j_e_priv:"Per inviare la richiesta spunti la casella dell'informativa privacy.",j_e_att:"Un attimo… riprovi tra qualche secondo.",j_invio:"Compilazione in corso…",j_e_invio:"Non siamo riusciti a inviare la richiesta. Può usare uno dei pulsanti qui sotto (email, Gmail, WhatsApp o Copia).",j_copiato:"Preventivo copiato! Ora può incollarlo dove desidera.",j_e_copia:"Non siamo riusciti a copiare: selezioni il testo a mano.",j_ok_h:"Richiesta inviata!",j_ok_p:"Grazie! Abbiamo ricevuto la Sua richiesta e Le risponderemo al contatto che ha indicato{spam}.<br>Ricordi: il preventivo è indicativo e sarà da noi confermato.",j_spam:" (controlli anche lo spam)",j_prova:"<b>Modalità prova:</b> non è partito nulla, perché manca l'indirizzo dello script Google.",j_torna:"Torna al sito",j_txt_t:"Richiesta di preventivo (indicativo) – Idumea Rooms",j_t_arr:"Arrivo",j_t_par:"Partenza",j_t_nt:"Notti",j_t_osp:"Ospiti",j_t_tot:"TOTALE INDICATIVO",j_t_nv:"Preventivo indicativo e non vincolante: sarà confermato da Idumea Rooms.",j_t_note:"Note del cliente",j_t_cont:"Contatto",j_t_ogg:"Richiesta preventivo",j_ph_cont:"nome@esempio.it oppure +39 333 1234567",j_ph_note:"Per esempio: arriviamo tardi, serve una culla, abbiamo un animale…",j_occ:"Occupato",j_max_ospiti:"Spiacenti! Il numero massimo di ospiti è {n}!",j_par:"Può partire in questa data (poi la suite è occupata)"};
   var lang="it",Dd=window.DISPONIBILITA,off=0;
   function T(k){return (lang!=="it"&&TRADUZIONI[lang]&&TRADUZIONI[lang][k])||IT[k]||""}
   function imposta(l){
@@ -2223,7 +2234,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
       fetch(url+(url.indexOf("?")<0?"?":"&")+"azione=prezzi").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
         if(fatto)return;if(!j||!j.ok||!j.csv)throw 0;
         fatto=true;clearTimeout(tm);
-        try{sessionStorage.setItem("idumeaPrezzi",JSON.stringify({t:Date.now(),csv:j.csv}))}catch(e){}
+        try{sessionStorage.setItem("idumeaPrezzi",JSON.stringify({t:Date.now(),csv:j.csv}))}catch(e){}try{localStorage.setItem("idumeaPrezziUltimo",j.csv)}catch(e){}
         fine(j.csv,"foglio");
       }).catch(function(){if(!fatto){fatto=true;clearTimeout(tm);riserva()}});
     }catch(e){if(!fatto){fatto=true;clearTimeout(tm);riserva()}}
@@ -2385,7 +2396,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     h+='<tr class="info"><td colspan="2"><b>'+T("j_tasse_incl")+"</b></td></tr>";
     $("pv-tab").innerHTML=h;agg();
   }
-  function consenso(){var on=$("f-priv").checked;$("pv-invia").disabled=!on||!Q;$("f-hint").className="f-hint"+(on?" ok":"")}
+  function consenso(){var on=$("f-priv").checked,b=$("pv-invia");b.disabled=!on||!Q;if(b.disabled)b.textContent=T("j_invio");else b.textContent=T("b_invia");$("f-hint").className="f-hint"+(on?" ok":"")}
   function apriPv(){
     Q=null;
     $("pv-corpo").style.display="block";$("pv-ok").style.display="none";$("f-esito").style.display="none";$("copia-esito").style.display="none";
@@ -2417,7 +2428,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     if(!c||(!mail&&!tel)){esito(T("j_e_cont"),"ko");$("f-contatto").focus();return}
     if($("f-trap").value)return;                                                /* trappola anti-spam */
     if(Date.now()-t0<2500){esito(T("j_e_att"),"ko");return}
-    var payload={nome:$("f-nome").value.trim(),contatto:c,suite:NOME[Q.suite],checkin:Q.ci,checkout:Q.co,notti:Q.n,adulti:Q.ad,bambini:Q.bb,consenso:true,totale:Q.tot,note:$("f-note").value.trim(),preventivo:testo(Q,c), fonte:FONTE,sito_web:""};
+    var payload={nome:$("f-nome").value.trim(),contatto:c,suite:NOME[Q.suite],checkin:Q.ci,checkout:Q.co,notti:Q.n,adulti:Q.ad,bambini:Q.bb,consenso:true,totale:Q.tot,note:$("f-note").value.trim(),preventivo:testo(Q,c),sito_web:""};
     var fine=function(prova){
       $("pv-corpo").style.display="none";var o=$("pv-ok");o.style.display="block";
       o.innerHTML="<h3>"+T("j_ok_h")+"</h3><p>"+F("j_ok_p",{spam:mail?T("j_spam"):""})+"</p>"+(prova?'<div class="pr-esito prova">'+T("j_prova")+"</div>":"")+'<p style="margin-top:14px"><button class="btn" type="button" id="ok-chiudi">'+T("j_torna")+"</button></p>";
@@ -2434,6 +2445,8 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
   $("pr-ad").onchange=$("pr-bb").onchange=function(){cal()};
   /* chiusura "Privacy": se il preventivo è aperto si torna lì */
   document.querySelectorAll("#privacy .chiudi2,#privacy .pr-chiudi-fondo a").forEach(function(a){a.onclick=function(e){if($("pv").classList.contains("on")){e.preventDefault();location.hash="#disponibilita"}}});
+  /* subito: disegna copertina e calendari con gli ultimi prezzi noti (o la copia di riserva), così nulla cambia di dimensione quando arrivano i dati del Foglio */
+  try{leggiCsv(localStorage.getItem("idumeaPrezziUltimo")||window.PREZZI_CSV||"");cal()}catch(e){}
   caricaListino(function(){cal()});
 
   addEventListener("keydown",function(e){if(e.key==="Escape"&&location.hash==="#privacy")location.hash=$("pv").classList.contains("on")?"#disponibilita":"#contatti"});
