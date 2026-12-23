@@ -10,7 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Scarica i calendari di Booking
+      - name: Scarica i calendari di Booking e Airbnb
+        id: agg
+        continue-on-error: true
         env:
           IDUMEA_ICAL_SUITE1: ${{ secrets.IDUMEA_ICAL_SUITE1 }}
           IDUMEA_ICAL_SUITE2: ${{ secrets.IDUMEA_ICAL_SUITE2 }}
@@ -23,3 +25,8 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add disponibilita.js
           git diff --cached --quiet || (git commit -m "Aggiorna disponibilità" && git push)
+      - name: Segna l'esecuzione come fallita se un calendario non rispondeva (così GitHub ti scrive)
+        if: steps.agg.outcome == 'failure'
+        run: |
+          echo "Un calendario non era raggiungibile: vedi il passaggio 'Scarica i calendari'."
+          exit 1
