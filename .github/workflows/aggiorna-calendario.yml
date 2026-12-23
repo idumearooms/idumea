@@ -19,14 +19,18 @@ jobs:
           IDUMEA_ICAL_AIRBNB_SUITE1: ${{ secrets.IDUMEA_ICAL_AIRBNB_SUITE1 }}
           IDUMEA_ICAL_AIRBNB_SUITE2: ${{ secrets.IDUMEA_ICAL_AIRBNB_SUITE2 }}
         run: python3 scripts/aggiorna_calendario.py disponibilita.js
+      - name: Copia di riserva dei prezzi (ultima lettura del Foglio Google)
+        id: prz
+        continue-on-error: true
+        run: python3 scripts/aggiorna_prezzi_da_foglio.py prezzi.csv prezzi.js index.html
       - name: Salva se è cambiato qualcosa
         run: |
           git config user.name "calendario-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add disponibilita.js
+          git add disponibilita.js prezzi.csv prezzi.js
           git diff --cached --quiet || (git commit -m "Aggiorna disponibilità" && git push)
-      - name: Segna l'esecuzione come fallita se un calendario non rispondeva (così GitHub ti scrive)
-        if: steps.agg.outcome == 'failure'
+      - name: Segna l'esecuzione come fallita se un calendario o i prezzi non rispondevano (così GitHub ti scrive)
+        if: steps.agg.outcome == 'failure' || steps.prz.outcome == 'failure'
         run: |
-          echo "Un calendario non era raggiungibile: vedi il passaggio 'Scarica i calendari'."
+          echo "Un calendario o la lettura dei prezzi non è andata a buon fine: vedi i passaggi sopra."
           exit 1
