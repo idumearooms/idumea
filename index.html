@@ -210,7 +210,7 @@ var TRADUZIONI = {
     priv_chk: "I have read the <a href=\"#privacy\">privacy policy</a> and agree to be contacted about this request.",
     f_hint: "To send us the request, tick the box above. We will contact you within 24 hours to finalise the quote and agree on payment by bank transfer/PayPal.",
     b_annulla: "Cancel and back to the site",
-    b_invia: "Send quote request",
+    b_invia: "Send request",
     alt_t: "Or copy the quote to your clipboard and send it to whoever you like!",
     a_mail: "Send by email",
     a_gmail: "Open in Gmail",
@@ -440,7 +440,7 @@ var TRADUZIONI = {
     priv_chk: "J'ai lu la <a href=\"#privacy\">politique de confidentialité</a> et j'accepte d'être recontacté au sujet de cette demande.",
     f_hint: "Pour nous envoyer la demande, cochez la case ci-dessus. Nous vous contacterons sous 24 h pour finaliser le devis et convenir du paiement par virement bancaire/PayPal.",
     b_annulla: "Annuler et revenir au site",
-    b_invia: "Envoyer la demande de devis",
+    b_invia: "Envoyer la demande",
     alt_t: "Ou copiez le devis dans le presse-papiers et envoyez-le à qui vous voulez !",
     a_mail: "Envoyer par e-mail",
     a_gmail: "Ouvrir dans Gmail",
@@ -670,7 +670,7 @@ var TRADUZIONI = {
     priv_chk: "He leído la <a href=\"#privacy\">política de privacidad</a> y acepto que me contacten por esta solicitud.",
     f_hint: "Para enviarnos la solicitud, marque la casilla de arriba. Nos pondremos en contacto con usted en 24 h para finalizar el presupuesto y acordar el pago por transferencia bancaria/PayPal.",
     b_annulla: "Cancelar y volver al sitio",
-    b_invia: "Enviar solicitud de presupuesto",
+    b_invia: "Enviar solicitud",
     alt_t: "O copie el presupuesto en el portapapeles y envíelo a quien desee.",
     a_mail: "Enviar por email",
     a_gmail: "Abrir en Gmail",
@@ -900,7 +900,7 @@ var TRADUZIONI = {
     priv_chk: "Ich habe die <a href=\"#privacy\">Datenschutzerklärung</a> gelesen und bin damit einverstanden, zu dieser Anfrage kontaktiert zu werden.",
     f_hint: "Um uns die Anfrage zu senden, setzen Sie das Häkchen oben. Wir melden uns innerhalb von 24 Stunden, um das Angebot abzuschließen und die Zahlung per Banküberweisung/PayPal zu vereinbaren.",
     b_annulla: "Abbrechen und zurück zur Website",
-    b_invia: "Angebotsanfrage senden",
+    b_invia: "Anfrage senden",
     alt_t: "Oder kopieren Sie das Angebot in die Zwischenablage und senden Sie es, an wen Sie möchten!",
     a_mail: "Per E-Mail senden",
     a_gmail: "In Gmail öffnen",
@@ -2114,7 +2114,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
       <label class="pv-chk"><input type="checkbox" id="f-priv"><span data-t="priv_chk">Ho letto l'<a href="#privacy">informativa privacy</a> e acconsento a essere ricontattato per questa richiesta.</span></label>
       <div class="f-hint" id="f-hint" data-t="f_hint">Per inviarci la richiesta, spunti la casella qui sopra. La contatteremo entro 24h per finalizzare il preventivo e accordarci sul pagamento tramite bonifico bancario/PayPal.</div>
       <div class="pr-esito" id="f-esito" style="display:none"></div>
-      <div class="pv-azioni"><button type="button" class="btn vuoto" id="pv-annulla" data-t="b_annulla">Annulla e torna al sito</button><button type="submit" class="btn" id="pv-invia" disabled data-t="b_invia">Invia richiesta preventivo</button></div>
+      <div class="pv-azioni"><button type="button" class="btn vuoto" id="pv-annulla" data-t="b_annulla">Annulla e torna al sito</button><button type="submit" class="btn" id="pv-invia" disabled data-t="b_invia">Invia richiesta</button></div>
     </form>
     <hr class="pv-sep">
     <div class="pv-alt-t" data-t="alt_t">Oppure copi il preventivo negli appunti e lo invii a chi desidera!</div>
@@ -2397,7 +2397,8 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     h+='<tr class="info"><td colspan="2"><b>'+T("j_tasse_incl")+"</b></td></tr>";
     $("pv-tab").innerHTML=h;agg();
   }
-  function consenso(){var on=$("f-priv").checked,b=$("pv-invia");b.disabled=!on||!Q;if(b.disabled)b.textContent=T("j_invio");else b.textContent=T("b_invia");$("f-hint").className="f-hint"+(on?" ok":"")}
+  function testoInvia(){var e=$("pv-invia");return lang==="it"?e._it:((TRADUZIONI[lang]&&TRADUZIONI[lang].b_invia)||e._it)}
+  function consenso(){var on=$("f-priv").checked,b=$("pv-invia");b.disabled=!on||!Q;if(b.disabled)b.textContent=T("j_invio");else b.textContent=testoInvia();$("f-hint").className="f-hint"+(on?" ok":"")}
   function apriPv(){
     Q=null;
     $("pv-corpo").style.display="block";$("pv-ok").style.display="none";$("f-esito").style.display="none";$("copia-esito").style.display="none";
@@ -2439,7 +2440,7 @@ header.solido nav{flex:0 1 auto;margin-left:auto}
     $("pv-invia").disabled=true;$("pv-invia").textContent=T("j_invio");
     fetch(PR.urlScript,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)})
       .then(function(){fine(false)})
-      .catch(function(){var b=$("pv-invia");b.disabled=false;b.textContent=T("b_invia");esito(T("j_e_invio"),"ko")});
+      .catch(function(){var b=$("pv-invia");b.disabled=false;b.textContent=testoInvia();esito(T("j_e_invio"),"ko")});
   };
   $("cal-prec").onclick=function(){if(off>0){off--;cal()}};
   $("cal-succ").onclick=function(){if(off<12){off++;cal()}};
