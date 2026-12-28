@@ -1,7 +1,7 @@
 /* File generato automaticamente. Non modificare. */
 window.DISPONIBILITA = {
  "attivo": true,
- "aggiornato": "2026-12-27 23:54 UTC",
+ "aggiornato": "2026-12-28 00:23 UTC",
  "suite1": [
   [
    "2026-12-28",
@@ -97,7 +97,7 @@ window.DISPONIBILITA = {
   ],
   [
    "2027-12-28",
-   "2028-12-27"
+   "2028-12-28"
   ]
  ],
  "suite2": [
@@ -207,7 +207,7 @@ window.DISPONIBILITA = {
   ],
   [
    "2027-12-28",
-   "2028-12-27"
+   "2028-12-28"
   ]
  ],
  "fonti": {
@@ -309,7 +309,7 @@ window.DISPONIBILITA = {
     ],
     [
      "2027-12-28",
-     "2028-12-27"
+     "2028-12-28"
     ]
    ]
   },
@@ -423,7 +423,7 @@ window.DISPONIBILITA = {
     ],
     [
      "2027-12-28",
-     "2028-12-27"
+     "2028-12-28"
     ]
    ]
   }
