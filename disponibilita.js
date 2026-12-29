@@ -1,14 +1,14 @@
 /* File generato automaticamente. Non modificare. */
 window.DISPONIBILITA = {
  "attivo": true,
- "aggiornato": "2026-12-29 01:07 UTC",
+ "aggiornato": "2026-12-29 03:11 UTC",
  "suite1": [
   [
    "2026-12-29",
    "2026-12-30"
   ],
   [
-   "2026-12-29",
+   "2026-12-30",
    "2027-01-07"
   ],
   [
@@ -106,7 +106,7 @@ window.DISPONIBILITA = {
    "2026-12-30"
   ],
   [
-   "2026-12-29",
+   "2026-12-30",
    "2027-01-23"
   ],
   [
@@ -214,7 +214,7 @@ window.DISPONIBILITA = {
   "suite1": {
    "booking": [
     [
-     "2026-12-29",
+     "2026-12-30",
      "2027-01-07"
     ],
     [
@@ -316,7 +316,7 @@ window.DISPONIBILITA = {
   "suite2": {
    "booking": [
     [
-     "2026-12-29",
+     "2026-12-30",
      "2027-01-23"
     ],
     [
